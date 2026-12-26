@@ -1,13 +1,3 @@
-<!--
-  ARSH BAJAJ — GitHub Profile README
-  SETUP:
-  1) Create a PUBLIC GitHub repository named exactly YOUR_USERNAME.
-  2) Put this file at the repository root as README.md.
-  3) Replace YOUR_USERNAME, YOUR_LINKEDIN_URL and YOUR_EMAIL everywhere.
-  4) Edit the featured-project links/descriptions when you are ready to showcase them.
-  5) Optional: add the contribution-snake workflow from .github/workflows/snake.yml.
--->
-
 <div align="center">
 
 <img
@@ -25,9 +15,9 @@
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-YOUR_USERNAME-101b16?style=flat-square&logo=github&logoColor=63f28b)](https://github.com/YOUR_USERNAME)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-101b16?style=flat-square&logo=linkedin&logoColor=0A66C2)](YOUR_LINKEDIN_URL)
-[![Email](https://img.shields.io/badge/Email-Say%20hello-101b16?style=flat-square&logo=gmail&logoColor=EA4335)](mailto:YOUR_EMAIL)
+[![GitHub](https://img.shields.io/badge/GitHub-YOUR_USERNAME-101b16?style=flat-square&logo=github&logoColor=63f28b)](https://github.com/ACodaB)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-101b16?style=flat-square&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/arsh-bajaj-774979230)
+[![Email](https://img.shields.io/badge/Email-Say%20hello-101b16?style=flat-square&logo=gmail&logoColor=EA4335)](mailto:arsh29bajaj@gmail.com)
 
 </div>
 
@@ -124,7 +114,7 @@ I enjoy understanding how things work under the hood — from machine-learning p
     <td width="50%" valign="top">
       <h3>🛠️ More projects</h3>
       <p>Browse my repositories for experiments, coursework and software projects.</p>
-      <a href="https://github.com/YOUR_USERNAME?tab=repositories">Explore repositories ↗</a>
+      <a href="https://github.com/ACodaB?tab=repositories">Explore repositories ↗</a>
     </td>
   </tr>
 </table>
@@ -169,8 +159,8 @@ I enjoy understanding how things work under the hood — from machine-learning p
 
 I'm always interested in connecting with people building thoughtful software and practical AI.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's%20connect-0d1117?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL)
-[![Email](https://img.shields.io/badge/Email-Get%20in%20touch-0d1117?style=for-the-badge&logo=gmail)](mailto:YOUR_EMAIL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's%20connect-0d1117?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/arsh-bajaj-774979230)
+[![Email](https://img.shields.io/badge/Email-Get%20in%20touch-0d1117?style=for-the-badge&logo=gmail)](mailto:arsh29bajaj@gmail.com)
 
 <br/>
 
