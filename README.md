@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=29&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Arsh+Bajaj+%F0%9F%91%8B;AI+Engineer;Building+with+LLMs%2C+RAG+and+Computer+Vision" alt="Hi, I'm Arsh Bajaj, AI Engineer" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=29&pause=1000&color=58A6FF&center=true&vCenter=true&width=850&lines=Hi%2C+I'm+Arsh+Bajaj+%F0%9F%91%8B;AI+Engineer;Building+with+LLMs%2C+RAG+and+Computer+Vision" alt="Hi, I'm Arsh Bajaj, AI Engineer" />
 </div>
  
 ## 💫 About Me
@@ -106,4 +106,3 @@ arsh = {
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=ACodaB&label=Profile+views&color=58A6FF&style=for-the-badge" alt="Profile views" />
 </div>
- 
